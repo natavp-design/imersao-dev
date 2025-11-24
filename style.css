@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&display=swap');
+
+/* Define variáveis de cor globais para serem usadas em todo o site */
+:root {
+    --primary-color: #404040;     /* Cor primária (cinza escuro) */
+    --secondary-color: #f0f8ff;   /* Cor secundária (aliceblue) */
+    --text-color: #ffffff;       /* Cor do texto principal (branco) */
+    --dark-text-color: #333;      /* Cor do texto para fundos claros (cinza escuro) */
+}
+
+/* Estilos aplicados ao corpo (body) da página */
+body {
+    background-color: var(--primary-color); /* Define a cor de fundo da página */
+    color: var(--text-color);               /* Define a cor padrão do texto */
+    font-family: Arial, sans-serif;         /* Define a família da fonte */
+    margin: 0;                              /* Remove a margem padrão do navegador */
+    font-family: "Lexend", sans-serif;
+}
+
+/* Estiliza o cabeçalho */
+.header {
+    text-align: center; /* Centraliza o texto e conteúdo dentro do cabeçalho */
+    padding: 20px;      /* Adiciona um espaçamento interno de 20 pixels */
+}
+
+.a {
+    color: aquamarine;
+}
+
+/* Estiliza o container da barra de busca */
+.search-container {
+    margin-top: 15px; /* Adiciona uma margem no topo para separar do título */
+}
+
+/* Estiliza o campo de input da busca */
+.search-input {
+    padding: 10px;           /* Adiciona espaçamento interno */
+    width: 300px;            /* Define a largura do campo */
+    border: 1px solid #ccc;  /* Adiciona uma borda cinza clara */
+    border-radius: 5px;      /* Arredonda os cantos do campo */
+}
+
+/* Estiliza o botão de busca */
+.search-button {
+    padding: 10px 15px;                       /* Adiciona espaçamento interno (vertical e horizontal) */
+    background-color: var(--secondary-color); /* Define a cor de fundo do botão */
+    color: var(--dark-text-color);            /* Define a cor do texto do botão */
+    border: none;                             /* Remove a borda padrão */
+    border-radius: 5px;                       /* Arredonda os cantos do botão */
+    cursor: pointer;                          /* Muda o cursor para uma "mãozinha" ao passar o mouse */
+}
+
+/* Estiliza a área de conteúdo principal */
+.main-content {
+    padding: 20px;                            /* Adiciona espaçamento interno */
+    min-height: 60vh;                         /* Garante que a área tenha uma altura mínima de 60% da tela */
+}
+
+/* Estiliza o rodapé */
+.footer {
+    text-align: center; /* Centraliza o conteúdo do rodapé */
+    padding: 20px;      /* Adiciona espaçamento interno */
+}
+
+/* Estiliza a lista (ul) dentro do rodapé */
+.footer ul {
+    list-style-type: none;   /* Remove os marcadores (bullets) da lista */
+    padding: 0;              /* Remove o preenchimento padrão da lista */
+    display: flex;           /* Coloca os itens da lista em linha (lado a lado) */
+    justify-content: center; /* Centraliza os itens da lista no container */
+}
+
+/* Adiciona espaçamento entre os itens da lista do rodapé */
+.footer li {
+    margin: 0 15px; /* Adiciona uma margem horizontal de 15px entre os itens */
+}
+
+/* Estiliza os links (a) no rodapé, incluindo o estado de visitado */
+.footer a, .footer a:visited {
+    color: var(--text-color); /* Define a cor do link como branca (definida na variável) */
+    text-decoration: none;    /* Remove o sublinhado do link */
+}
+
+/* Estiliza o container dos cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Espaçamento entre os cards */
+    justify-content: center;
+}
+
+/* Estiliza cada card individualmente */
+.card {
+    background-color: var(--secondary-color);
+    color: var(--dark-text-color);
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
